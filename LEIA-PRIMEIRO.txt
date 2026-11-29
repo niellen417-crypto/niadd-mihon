@@ -1,0 +1,8 @@
+NIADD PARA MIHON
+
+Este ZIP NAO e um APK. Ele e um projeto inicial preparado para tentar gerar o APK usando GitHub Actions, sem instalar compiladores no celular.
+
+Comece lendo README.md.
+
+Arquivo principal: source/Niadd.kt
+Workflow: .github/workflows/build-apk.yml
